@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Offline study, practice, and exam simulator for Cloud Computing." />
+  <title>Cloud Computing Studio</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☁️</text></svg>" />
+</head>
+<body>
+  <header class="app-header">
+    <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <a href="#/" class="brand" aria-label="Home">
+      <span class="brand-mark">☁️</span>
+      <span class="brand-text">Cloud Computing <b>Studio</b></span>
+    </a>
+    <nav id="mainNav" class="main-nav" aria-label="Primary">
+      <a href="#/" data-route="dashboard">Dashboard</a>
+      <a href="#/study" data-route="study">Study</a>
+      <a href="#/practice" data-route="practice">Practice</a>
+      <a href="#/exams" data-route="exams">Exams</a>
+      <a href="#/review" data-route="review">Review</a>
+    </nav>
+    <button id="themeToggle" class="theme-toggle" aria-label="Toggle light/dark theme" title="Toggle theme">🌙</button>
+  </header>
+
+  <main id="app" class="app-main" tabindex="-1">
+    <!-- views render here -->
+  </main>
+
+  <footer class="app-footer">
+    <span>Cloud Computing Studio — offline study tool. Progress saved locally in your browser.</span>
+  </footer>
+
+  <!-- Data files MUST load before app.js -->
+  <script src="js/data/lectures.js"></script>
+  <script src="js/data/questions.js"></script>
+  <script src="js/data/exams.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

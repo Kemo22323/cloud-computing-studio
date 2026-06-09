@@ -1,0 +1,17 @@
+# Keep raw source materials OUT of the repo / deploy.
+# Content is already extracted into js/data/*.js.
+*.pptx
+*.ppt
+*.pdf
+*.docx
+*.doc
+
+# Temporary extraction output
+_extract/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/
